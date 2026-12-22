@@ -5,10 +5,8 @@ I'm a Master's student in **Networks, Mobility & Embedded Systems**, based in Al
 My interests lie at the intersection of:
 
 - ⚛️ **Quantum Computing** — Quantum circuits, noisy quantum simulation and quantum error correction.
-- 🧠 **Artificial Intelligence** — Intelligent algorithms and computational models.
-- 💻 **Computer Science** — Parallel computing, algorithms, C/C++ and system development.
+- 💻 **Computer Science** — Parallel computing, algorithms, C and system development.
 - 🔌 **Embedded Systems** — Electronics, low-level programming and hardware-software integration.
-- 🚀 **Aerospace Technologies** — Satellites, space systems and autonomous technologies.
 
 ### 🔬 Current Focus
 
@@ -16,11 +14,16 @@ Currently exploring **parallel simulation of noisy quantum circuits and quantum 
 
 Particularly interested in understanding how parallel computing can contribute to the simulation and study of increasingly complex quantum systems.
 
+### Projects
+
+- [GpuQuantumSim](https://github.com/RayaneAREZKI/GpuQuantumSim): statevector simulation benchmarks and H₂ VQE with CUDA-Q.
+- [Physica](https://github.com/RayaneAREZKI/Physica-Black-Holes): relativistic black hole ray tracer in Rust.
+
 ### 🛠️ Technologies & Tools
 
-- **Languages:** C, C++
+- **Languages:** Python, Rust, C
 - **Fields:** Quantum Computing, Embedded Systems, Electronics, Parallel Computing
-- **Interests:** Python, AI, Scientific Computing, Aerospace Engineering
+- **Interests:** Scientific Computing
 
 ### 🌍 Always Exploring
 
