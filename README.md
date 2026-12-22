@@ -22,7 +22,7 @@ Particularly interested in understanding how parallel computing can contribute t
 ### 🛠️ Technologies & Tools
 
 - **Languages:** Python, Rust, C
-- **Fields:** Quantum Computing, Embedded Systems, Electronics, Parallel Computing
+- **Fields:** Quantum Computing, Embedded Systems, Parallel Computing, Parallel Architectures and Distributed Systems
 - **Interests:** Scientific Computing
 
 ### 🌍 Always Exploring
