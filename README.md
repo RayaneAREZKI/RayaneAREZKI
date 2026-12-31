@@ -16,7 +16,7 @@ Particularly interested in understanding how parallel computing can contribute t
 
 ### Projects
 
-- [GpuQuantumSim](https://github.com/RayaneAREZKI/GpuQuantumSim): statevector simulation benchmarks and H₂ VQE with CUDA-Q.
+- [MiniQSim](https://github.com/RayaneAREZKI/MiniQSim): A small state-vector quantum circuit simulator in C.
 - [Physica-Black-Holes](https://github.com/RayaneAREZKI/Physica-Black-Holes): relativistic black hole ray tracer in Rust.
 - [MPI-Heat](https://github.com/RayaneAREZKI/MPI-Heat): MPI heat diffusion simulation.
 
